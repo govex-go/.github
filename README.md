@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/govex-go/govex/master/docs/media/logo-dark.png" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/govex-go/govex/master/docs/media/logo-light.png" />
-    <img alt="GoVex" src="https://raw.githubusercontent.com/govex-go/govex/master/docs/media/logo-light.png" width="280" />
+    <source media="(prefers-color-scheme: light)" srcset="[https://github.com/user-attachments/assets/8dca8ca3-44b5-4880-af27-4a4b0504d96c" />
+    <img alt="GoVex" src="https://github.com/user-attachments/assets/8dca8ca3-44b5-4880-af27-4a4b0504d96c" width="280" />
   </picture>
 </p>
 
